@@ -1,0 +1,8 @@
+.env
+hcloud_token
+
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+*.tfvars
